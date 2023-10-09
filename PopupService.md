@@ -1,5 +1,4 @@
 ### PopupService Guide
-**(Or how i learned to stop worrying and love generics)**
 
 _**This page will need a new cleanup, as it was written a while ago, it also needs a style fix**_
 
